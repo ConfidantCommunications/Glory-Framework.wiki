@@ -30,7 +30,7 @@ Pages are holders for actors, which are the graphics, etc. displayed on screen. 
 
 Normal pages will obey the pageForward and pageBackward navigation and are included in the normal page ordering. Alternatively, overlay pages are intended for modal-style dialogs, and once they are dismissed the application returns you to the page you were on when you left.
 
-When you define an overlay page, be sure to include a "control" type actor which is able to dismiss the overlay. See this example:
+When you define an overlay page, be sure to include an actor of type "control" which is able to dismiss the overlay. See this example:
 
 	<page id="options" type="overlay" original="" width="960" height="640">
 		<actor id="background" type="prop" z="0" x="0" y="0" width="960" height="640" src="options/actor_0000_background.png"></actor>
@@ -42,7 +42,7 @@ Note in the above example that it is possible and necessary to provide two actio
 
 ##Actors
 
-Note that in the example above, the actor tags have two valid type attributes:
+You may have noticed that the actor tags have two valid type attributes:
 * prop
 * control
 
