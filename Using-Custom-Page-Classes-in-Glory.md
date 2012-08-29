@@ -27,3 +27,5 @@ The class name should start with a capital P with the id of your page after that
 			star.rotation+=20;
 		}
 	}
+
+References to all of the actors on the page are stored in a hash called “myActors”. Just retrieve them using the actor id as a key, like illustrated above. It is also possible to retrieve assets directly from the NME Assets class. 
