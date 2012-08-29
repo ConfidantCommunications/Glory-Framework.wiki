@@ -25,6 +25,8 @@ Currently there are three official button actions available:
 
 When you use pageSkipTo, follow it with a colon and the id of the page you want to visit when the button is pressed. The example above summons the "options" page.
 
+If you do not want controls that persist on every page, use "control" actors for your navigation, as described in the Actors section below.
+
 ## Pages
 Pages are holders for actors, which are the graphics, etc. displayed on screen. There are currently two valid values for the "type" attribute:
 * normal
