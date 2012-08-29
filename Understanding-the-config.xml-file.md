@@ -30,3 +30,20 @@ Pages are holders for actors, which are the graphics, etc. displayed on screen. 
 
 Normal pages will obey the pageForward and pageBackward navigation and are included in the normal page ordering. Alternatively, overlay pages are intended for modal-style dialogs, and once they are dismissed the application returns you to the page you were on when you left.
 
+When you define an overlay page, be sure to include a "control" type actor which is able to dismiss the overlay. See this example:
+
+	<page id="options" type="overlay" original="" width="960" height="640">
+		<actor id="background" type="prop" z="0" x="0" y="0" width="960" height="640" src="options/actor_0000_background.png"></actor>
+		<actor id="limerick" type="control" action="pageSkipTo:limerickPage,transitionOut:options" z="5" x="235" y="366" width="198" height="185" src="options/actor_0005_limerick.png"></actor>
+		<actor id="close" z="6" type="control" action="transitionOut:options" x="860" y="40" width="50" height="50" src="closeX.svg" ></actor>
+	</page>
+
+Note in the above example that it is possible and necessary to provide two actions to actors which trigger a page change. The "transitionOut:yourPageId" action is necessary to dismiss the overlay page which is currently displaying – just separate that command from the other commands using a comma.
+
+##Actors
+
+Note that in the example above, the actor tags have two valid type attributes:
+* prop
+* control
+
+If the actor is not intended to be clickable, use the "prop" value to save memory. Currently actors are added in the order which they appear in the config.xml file. The z attribute is currently useless but may be used in the future.
