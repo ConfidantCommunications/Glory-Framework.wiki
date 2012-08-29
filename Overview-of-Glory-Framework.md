@@ -1,4 +1,4 @@
-Glory Framework is a page-based media framework built using Haxe, NME, and PureMVC. 
+Glory Framework is a page-based media framework built using [Haxe](http://haxe.org/), [NME](http://haxenme.org/), and [PureMVC](http://PureMVC.org/). 
 
 It can be used for interactive e-books, adventure games, slide presentations on any target supported by NME.
 
