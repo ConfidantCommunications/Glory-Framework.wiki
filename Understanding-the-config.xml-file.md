@@ -9,6 +9,8 @@ A basic config file only requires the following basic structure:
 			<actor id="bg1" z="0" type="prop" x="0" y="0" width="960" height="640" src="title/title.jpg" ></actor>  
 		</page>  
 	</pages>  
+**IMPORTANT:** There must be one page with an id attribute of "title". This serves as the "home" page of the framework.
+
 ## Controls
 Of course, you will want to have some controls to flip between pages. A control tag looks like this:
 
