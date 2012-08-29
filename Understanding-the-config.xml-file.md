@@ -12,11 +12,11 @@ A basic config file only requires the following basic structure:
 **IMPORTANT:** There must be one page with an id attribute of "title". This serves as the "home" page of the framework.
 
 ## Controls
-Of course, you will want to have some controls to flip between pages. A control tag looks like this:
+Of course, you will want to have some controls to flip between pages. Here’s an example:
 
 	<button id="bOptions" action="pageSkipTo:options" z="18" x="849" y="-11" width="111" height="71" src="nav/bOptions.png"></button>
 
-Place that tag within the <controls></controls> tags. Right now just "buttons" are available but future releases of the framework may allow for other controls such as those found in HaxeWing.
+Place that tag within the <controls></controls> tags. Right now just "button" tags are available but future releases of the framework may allow for other controls such as those found in [HaxeWing](http://svn.aswing.org/aswing/trunk/haXeAsWing/).
 
 Currently there are three official button actions available:
 * pageSkipTo
