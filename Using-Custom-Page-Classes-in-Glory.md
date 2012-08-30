@@ -28,4 +28,4 @@ The class name should start with a capital P with the id of your page after that
 		}
 	}
 
-References to all of the actors on the page are stored in a hash called “myActors”. Just retrieve them using the actor id as a key, like illustrated above. It is also possible to retrieve assets directly from the NME Assets class. 
+The init() function gets called once the page has been built and has instances of all its actors. That is where you should start with any code that needs instances of those actors. References to all of them are stored in a hash called “myActors”. Just retrieve them using the actor id as a key, like illustrated above. It is also possible to retrieve assets directly from the NME Assets class if desired. 
