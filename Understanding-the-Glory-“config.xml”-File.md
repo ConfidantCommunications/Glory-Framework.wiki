@@ -28,7 +28,7 @@ When you use pageSkipTo, follow it with a colon and the id of the page you want 
 If you do not want controls that persist on every page, use “control” actors for your navigation, as described in the Actors section below.
 
 ## Pages
-Pages are holders for actors, which are the graphics, etc. displayed on screen. There are currently two valid values for the "type" attribute:
+Pages are holders for actors, which are the graphics, etc. displayed on screen. Each page should have a unique id, and there are currently two valid values for the "type" attribute:
 * normal
 * overlay
 
@@ -45,6 +45,7 @@ When you define an overlay page, be sure to include an actor of type “control�
 Note in the above example that it is possible and necessary to provide two actions to actors which trigger a page change. The “transitionOut:yourPageId” action is necessary to dismiss the overlay page which is currently displaying – just separate that command from the other commands using a comma.
 
 ##Actors
+It is good practise to give each actor in your application a unique id, even if actors are in separate pages. Otherwise you may experience errors due to duplicate view mediators, if you must know.
 
 You may have noticed that the actor tags have two valid type attributes:
 * prop
