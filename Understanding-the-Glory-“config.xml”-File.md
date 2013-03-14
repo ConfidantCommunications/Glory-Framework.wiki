@@ -55,6 +55,7 @@ If the actor is not intended to be clickable, use the “prop” value to save m
 
 ##Sounds
 Use a sound tag within a page to make a sound available for playback:
+
 	<sound id="s_limerickPage" src="p1/limerickPCM.wav" autoPlay="false" ></sound>
 
 I recommend using a wav file encoded in PCM codec for widest compatibility among devices. If you try another codec and want it to work in HTML5, be sure to test it on different browsers. Seriously.
