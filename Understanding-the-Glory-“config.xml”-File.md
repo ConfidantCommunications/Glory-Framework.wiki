@@ -1,6 +1,6 @@
 The Glory Framework is configured primarily using the config.xml file found in /assets. Open up that file in a text editor, preferably one that features syntax highlighting. 
 
-A basic config file only requires the following basic structure:
+A basic config file only requires the following structure:
 
 	<?xml version="1.0" encoding="UTF-8"?>  
 	<pages>  
@@ -61,3 +61,6 @@ Use a sound tag within a page to make a sound available for playback:
 I recommend using a wav file encoded in PCM codec for widest compatibility among devices. If you try another codec and want it to work in HTML5, be sure to test it on different browsers. Seriously.
 
 Sound settings currently feature an autoPlay flag. Future releases will feature a "loop" attribute.
+
+##Page Transitions
+Each page has "transitionIn" and "transitionOut" functions. They default to simple 1-second fades, but these can be overridden by using the custom page class feature. By editing the "transitionOutTime" attribute on the page tag in the config.xml file, you have control over whether the transitionIn overlaps with the transitionOut. See the provided config.xml file and custom page class file to see examples of this.
