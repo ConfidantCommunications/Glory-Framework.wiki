@@ -53,6 +53,8 @@ You may have noticed that the actor tags have two valid type attributes:
 
 If the actor is not intended to be clickable, use the “prop” value to save memory. Currently actors are added in the order which they appear in the config.xml file. The z attribute is currently useless but may be used in the future.
 
+Actors may be .png,.jpg,.gif,.svg, or even swf assets. All actors may be referenced using a file path in the "src" attribute, except for swf assets which follow the embedding names specified in the [OpenFL documentation](http://www.openfl.org/learn/tutorials/using-swf-assets/). SWF assets may be embedded as an entire file e.g."swflibrary:" or just a particular MovieClip, e.g. "swflibrary:MyMovieClip". See the example directory for a code sample.
+
 ##Sounds
 Use a sound tag within a page to make a sound available for playback:
 
