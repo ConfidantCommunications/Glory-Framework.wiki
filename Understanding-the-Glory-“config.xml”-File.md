@@ -44,7 +44,7 @@ When you define an overlay page, be sure to include an actor of type “control�
 
 Note in the above example that it is possible and necessary to provide two actions to actors which trigger a page change. The “transitionOut:yourPageId” action is necessary to dismiss the overlay page which is currently displaying – just separate that command from the other commands using a comma.
 
-##Actors
+## Actors
 It is good practise to give each actor in your application a unique id, even if actors are in separate pages. Otherwise you may experience errors due to duplicate view mediators, if you must know.
 
 You may have noticed that the actor tags have two valid type attributes:
@@ -55,7 +55,7 @@ If the actor is not intended to be clickable, use the “prop” value to save m
 
 Actors may be .png,.jpg,.gif,.svg, or even swf assets. All actors may be referenced using a file path in the "src" attribute, except for swf assets which follow the embedding names specified in the [OpenFL documentation](http://www.openfl.org/learn/tutorials/using-swf-assets/). SWF assets may be embedded as an entire file e.g."swflibrary:" or just a particular MovieClip, e.g. "swflibrary:MyMovieClip". See the example directory for a code sample.
 
-##Sounds
+## Sounds
 Use a sound tag within a page to make a sound available for playback:
 
 	<sound id="s_limerickPage" src="p1/limerickPCM.wav" autoPlay="false" ></sound>
@@ -64,5 +64,5 @@ I recommend using a wav file encoded in PCM codec for widest compatibility among
 
 Sound settings currently feature an autoPlay flag. Future releases will feature a "loop" attribute.
 
-##Page Transitions
+## Page Transitions
 Each page has "transitionIn" and "transitionOut" functions. They default to simple 1-second fades, but these can be overridden by using the custom page class feature. By editing the "transitionOutTime" attribute on the page tag in the config.xml file, you have control over whether the transitionIn overlaps with the transitionOut. See the provided config.xml file and custom page class file to see examples of this.
