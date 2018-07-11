@@ -2,13 +2,13 @@ Apart from the normal project.xml file (which is normal for OpenFL), Glory Frame
 
 A basic config file only requires the following structure:
 ```
-	<?xml version="1.0" encoding="UTF-8"?>  
-	<pages>  
-		<controls></controls>  
-		<page id="title" type="normal" original="" width="960" height="640">  
-			<actor id="bg1" z="0" type="prop" x="0" y="0" width="960" height="640" src="title/title.jpg" ></actor>  
-		</page>  
-	</pages>  
+<?xml version="1.0" encoding="UTF-8"?>  
+<pages>  
+	<controls></controls>  
+	<page id="title" type="normal" original="" width="960" height="640">  
+		<actor id="bg1" z="0" type="prop" x="0" y="0" width="960" height="640" src="title/title.jpg" ></actor>  
+	</page>  
+</pages>  
 ```
 **IMPORTANT:** There must be one page with an _id_ attribute of “title”. This serves as the “home” page of the framework.
 
