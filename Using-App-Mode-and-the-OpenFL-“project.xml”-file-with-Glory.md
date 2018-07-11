@@ -12,7 +12,9 @@ When **NOT** in App Mode, all assets are simply deployed along with the applicat
 When using App Mode you will need to add special tags for allowing swf and sound assets:
 
 For SWF:
-`<library path="assets/swflibrary.swf" preload="true" id="swflibrary" if="appMode" />`
+```
+<library path="assets/swflibrary.swf" preload="true" id="swflibrary" if="appMode" />
+```
 
 For Sounds:
 ```
@@ -28,4 +30,4 @@ For example, in the config.xml there may be a sound node like so:
 
 Glory will use the id of this node when preparing the sounds for a page. The project.xml controls how it is embedded, whereas the config.xml controls how Glory makes it available in the page build procedure.
 
-In a similar way, a page node containing a _swflibrary_ attribute must have a corresponding library with an _id_ of the same value in the project.xml if using app mode. Please read [SWF to Glory Workflow](https://github.com/ConfidantCommunications/Glory-Framework/wiki/SWF-to-Glory-Workflow) for complete information.
+In a similar way, a page node containing a _swflibrary_ attribute (in config.xml) must have a corresponding library with an _id_ of the same value in project.xml if using app mode. Please read [SWF to Glory Workflow](https://github.com/ConfidantCommunications/Glory-Framework/wiki/SWF-to-Glory-Workflow) for complete information.
