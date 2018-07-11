@@ -68,4 +68,4 @@ Enter multiple file paths separated by commas, and OpenFL will choose the approp
 Sound settings currently feature an _autoPlay_ attribute. Future releases may feature a _loop_ attribute.
 
 ## Page Transitions
-Each page has "transitionIn" and "transitionOut" functions. They default to simple 1-second fades, but these can be overridden by using the custom page class feature. By editing the "transitionOutTime" attribute on the page tag in the config.xml file, you have some control over whether the transitionIn overlaps with the transitionOut. See the provided config.xml file and custom page class file to see examples of this.
+Each page has "transitionIn" and "transitionOut" functions. They default to simple 1-second fades, but these can be overridden by using the custom page class feature. By editing the "transitionOutTime" attribute on the page tag in the config.xml file, you have some control over whether the transitionIn overlaps with the transitionOut. See the provided config.xml file and custom page class file in the [/examples](https://github.com/ConfidantCommunications/Glory-Framework/tree/master/examples) folder to see this.
