@@ -17,9 +17,9 @@ Of course, you will want to have some controls to flip between pages. Here’s a
 
 	<button id="bOptions" action="pageSkipTo:options" z="18" x="849" y="-11" width="111" height="71" src="nav/bOptions.png"></button>
 
-Place that tag within the `<controls></controls>` tags. Right now just "button" tags are available but future releases of the framework may allow for other GUI controls such as those found [here](http://haxe.org/doc/libraries?lang=en).
+Place button tags within the `<controls></controls>` tags. Right now just “button” tags are available but future releases of the framework may allow for other GUI controls.
 
-Currently there are these button actions available for buttons and actors with _type_ of "control":
+Currently there are these button actions available for buttons and actors with _type_ of “control”:
 * pageSkipTo
 * pageForward
 * pageBackward
