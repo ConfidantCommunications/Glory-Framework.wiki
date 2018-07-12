@@ -2,7 +2,7 @@ SWF assets are a good option for keeping your Glory project organised. This is d
 
 The first step is to create your assets in Flash or Adobe Animate. Make them as MovieClips in your library and make sure "Export for ActionScript" is checked in the library item options. Make note of the Class name used, and make sure the first letter is capitalized. Export the .swf file and place it in your project’s /assets folder.
 
-When using App Mode with Flash (more on this [here]() you can use the .swf file as it is. Simply make sure there is a library node in your project.xml file like so:
+When using App Mode with Flash (more on this [here](https://github.com/ConfidantCommunications/Glory-Framework/wiki/Using-App-Mode-and-the-OpenFL-%E2%80%9Cproject.xml%E2%80%9D-file-with-Glory)) you can use the .swf file as it is. Simply make sure there is a library node in your project.xml file like so:
 ```
 <library path="assets/swflibrary.swf" preload="true" id="swflibrary" if="appMode" />
 ```
