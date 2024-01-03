@@ -3,3 +3,4 @@ Here’s the current wish list of potential features. No promises on delivery da
 * Gesture support
 * Particle/filter effects
 * 3D assets
+* Per-page SEO support
